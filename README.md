@@ -7,6 +7,8 @@
 
 Hardware tests for the FM Towns family made by analyzing actual hardware.
 
+These tests were created to improve the accuracy of the [Geartowns](https://github.com/drhelius/Geartowns) emulator.
+
 <img width="500" src="https://github.com/user-attachments/assets/a0fd44a3-dd47-4b58-8713-ec0885b19b4a" />
 
 
